@@ -2,8 +2,8 @@
 
 ## M.Sc. Statistics Project
 
-**Author:** M.Sc. Statistics Student  
-**Date:** October 2025  
+**Author:** AVISIKTA DAS 
+**Date:** FEBRUARY 2025  
 **Database:** MySQL 8.0+
 
 ---
@@ -911,16 +911,9 @@ This project is open for educational purposes. Suggestions for improvements:
 ## 📧 Contact & Support
 
 For questions or issues:
-- Email: your.email@university.edu
-- GitHub Issues: [Project Repository]
-- Office Hours: [Schedule]
+- Email: avisikta.bhu.stats26@gmail.com
+  
 
----
-
-## 📄 License
-
-This project is licensed for educational use only.  
-© 2025 M.Sc. Statistics Program
 
 ---
 
@@ -937,17 +930,3 @@ Special thanks to:
 **Last Updated:** October 2025  
 **Version:** 1.0  
 **Status:** Production Ready
-
----
-
-## Quick Start Checklist
-
-- [ ] MySQL 8.0+ installed
-- [ ] Execute `airlines_schema.sql`
-- [ ] Execute `airlines_data_insert.sql`
-- [ ] Verify data with sample queries
-- [ ] Run statistical analysis queries
-- [ ] Export data for R/Python analysis
-- [ ] Begin your research project!
-
-**Happy Analyzing! 📊✈️**
